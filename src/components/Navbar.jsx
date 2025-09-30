@@ -40,7 +40,7 @@ const Navbar = () => {
       animate={{ y: 0 }}
       transition={{ type: 'spring', stiffness: 120, damping: 14 }}
       className={`fixed w-full z-50 transition-all duration-300 ease-in-out ${
-        isScrolled ? 'bg-white shadow-navbar text-dark-text' : 'bg-transparent text-white'
+        isScrolled ? 'bg-white shadow-navbar text-dark-text' : 'bg-transparent text-gray-700'
       }`}
     >
       <div className="container mx-auto flex justify-between items-center py-4 px-4 md:px-8">
