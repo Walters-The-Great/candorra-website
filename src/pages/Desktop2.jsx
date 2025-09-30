@@ -32,7 +32,7 @@ const Desktop2 = () => {
       sqft: "10*10",
       rooms: 6,
       price: 629000,
-      image: "assets/images/rectangle_27.png",
+      image: "/assets/images/rectangle_27.png",
     },
     {
       id: 2,
@@ -42,7 +42,7 @@ const Desktop2 = () => {
       sqft: "12*15",
       rooms: 7,
       price: 850000,
-      image: "assets/images/rectangle_30.png",
+      image: "/assets/images/rectangle_30.png",
     },
     {
       id: 3,
@@ -52,7 +52,7 @@ const Desktop2 = () => {
       sqft: "8*10",
       rooms: 5,
       price: 450000,
-      image: "assets/images/rectangle_29.png",
+      image: "/assets/images/rectangle_29.png",
     },
   ];
 
@@ -65,7 +65,7 @@ const Desktop2 = () => {
       sqft: "10*10",
       rooms: 6,
       price: 629000,
-      image: "assets/images/frame_18.png",
+      image: "/assets/images/frame_18.png",
     },
     {
       id: 2,
@@ -75,7 +75,7 @@ const Desktop2 = () => {
       sqft: "10*10",
       rooms: 6,
       price: 629000,
-      image: "assets/images/frame_18_1.png",
+      image: "/assets/images/frame_18_1.png",
     },
     {
       id: 3,
@@ -85,7 +85,7 @@ const Desktop2 = () => {
       sqft: "10*10",
       rooms: 6,
       price: 629000,
-      image: "assets/images/frame_18_2.png",
+      image: "/assets/images/frame_18_2.png",
     },
     {
       id: 4,
@@ -95,7 +95,7 @@ const Desktop2 = () => {
       sqft: "10*10",
       rooms: 6,
       price: 629000,
-      image: "assets/images/frame_22.png",
+      image: "/assets/images/frame_22.png",
     },
   ];
 
@@ -106,7 +106,7 @@ const Desktop2 = () => {
       role: "Top Customer",
       date: "02-04-2022",
       quote: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Vestibulum ante ipsum primis.",
-      avatar: "assets/images/ellipse_9_1.svg", // Placeholder, replace with actual image
+      avatar: "/assets/images/ellipse_9_1.svg", // Placeholder, replace with actual image
     },
     {
       id: 2,
@@ -114,7 +114,7 @@ const Desktop2 = () => {
       role: "Satisfied Client",
       date: "15-03-2023",
       quote: "The service was exceptional, and they helped me find my dream home quickly and efficiently.",
-      avatar: "assets/images/ellipse_9_2.svg", // Placeholder
+      avatar: "/assets/images/ellipse_9_2.svg", // Placeholder
     },
     {
       id: 3,
@@ -122,7 +122,7 @@ const Desktop2 = () => {
       role: "Happy Buyer",
       date: "20-01-2024",
       quote: "Professional and trustworthy. I highly recommend Candorra for all your real estate needs.",
-      avatar: "assets/images/ellipse_9_3.svg", // Placeholder
+      avatar: "/assets/images/ellipse_9_3.svg", // Placeholder
     },
     {
       id: 4,
@@ -130,7 +130,7 @@ const Desktop2 = () => {
       role: "Investor",
       date: "10-11-2023",
       quote: "Great market insights and excellent property options. A truly reliable partner.",
-      avatar: "assets/images/ellipse_9_4.svg", // Placeholder
+      avatar: "/assets/images/ellipse_9_4.svg", // Placeholder
     },
   ];
 
@@ -140,7 +140,7 @@ const Desktop2 = () => {
       <section
         id="hero"
         className="relative h-[700px] bg-cover bg-center flex items-center justify-center text-white"
-        style={{ backgroundImage: "url(assets/images/rectangle_3.png)" }}
+        style={{ backgroundImage: "url(/assets/images/rectangle_3.png)" }}
       >
         <div className="absolute inset-0 bg-black opacity-50"></div>
         <div className="container mx-auto relative z-10 text-center md:text-left">
@@ -259,12 +259,12 @@ const Desktop2 = () => {
           </motion.div>
           <motion.div variants={itemVariants} className="relative flex justify-center lg:justify-end">
             <img
-              src="assets/images/rectangle_14.png"
+              src="/assets/images/rectangle_14.png"
               alt="Service Image 1"
               className="w-full md:w-3/4 lg:w-2/3 rounded-lg shadow-lg transform  transition-transform duration-500"
             />
             <img
-              src="assets/images/rectangle_15.png"
+              src="/assets/images/rectangle_15.png"
               alt="Service Image 2"
               className="absolute bottom-0 left-0 w-2/3 md:w-1/2 lg:w-2/5 rounded-lg shadow-xl transform  transition-transform duration-500"
             />
@@ -325,7 +325,7 @@ const Desktop2 = () => {
               {/* Main image card */}
               <div className="relative w-full h-full rounded-lg overflow-hidden shadow-xl z-10">
                 <img
-                  src="assets/images/rectangle_25.png"
+                  src="/assets/images/rectangle_25.png"
                   alt="Benefits Image"
                   className="w-full h-full object-cover"
                 />
@@ -454,7 +454,7 @@ const Desktop2 = () => {
               variants={itemVariants}
               className="rounded-2xl shadow-lg overflow-hidden bg-white col-span-2"
             >
-              <img src="assets/images/rectangle_31.png" alt="Listing" className="w-full h-36 object-cover" />
+              <img src="/assets/images/rectangle_31.png" alt="Listing" className="w-full h-36 object-cover" />
             </motion.div>
           </div>
           {/* Right Card */}
@@ -463,7 +463,7 @@ const Desktop2 = () => {
             className="flex-1 max-w-xs rounded-2xl shadow-lg overflow-hidden bg-white"
             style={{ minWidth: '220px' }}
           >
-            <img src="assets/images/frame_18_2.png" alt="Listing" className="w-full h-72 object-cover" />
+            <img src="/assets/images/frame_18_2.png" alt="Listing" className="w-full h-72 object-cover" />
           </motion.div>
         </div>
       </motion.section>
@@ -488,7 +488,7 @@ const Desktop2 = () => {
               }}
             >
               <img
-                src="assets/images/rectangle_25.png"
+                src="/assets/images/rectangle_25.png"
                 alt="Testimonials Background"
                 className="w-full h-full object-cover object-center rounded-xl"
                 style={{
@@ -549,7 +549,7 @@ const Desktop2 = () => {
         </motion.p>
         <motion.img
           variants={itemVariants}
-          src="assets/images/rectangle_31.png" // Example image
+          src="/assets/images/rectangle_31.png" // Example image
           alt="About Us"
           className="w-full max-w-4xl mx-auto rounded-lg shadow-lg"
         />
